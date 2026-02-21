@@ -70,8 +70,7 @@ Aqui estão alguns dos projetos que desenvolvi utilizando **HTML e CSS**, focado
 - 👉 [Culturama](https://github.com/carolinarlima/culturama)  
 
 ---
-
-
+[Caixa - Inteligência Artificial na Prática.pdf](https://github.com/user-attachments/files/25462247/Carolina.Lima.-.Caixa.-.Inteligencia.Artificial.na.Pratica.pdf)
 ---
 
 ## 📬 Contato
