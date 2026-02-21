@@ -54,10 +54,23 @@ A criatividade é essencial em **design gráfico, branding, marketing digital e 
 
 ---
 
-Oferecendo meus serviços
+# Oferecendo meus serviços
 Se você busca uma **Desenvolvedora Front-End** para criar **landing pages e sites com HTML e CSS**, conheça meu trabalho e entre em contato pelo meu GitHub:
 
 👉 [github.com/carolinarlima](https://github.com/carolinarlima)
+
+# 💻 Projetos Front-End
+
+Aqui estão alguns dos projetos que desenvolvi utilizando **HTML e CSS**, focados em **landing pages e sites responsivos**:
+
+- 👉 [Portfolio](https://github.com/carolinarlima/portfolio)  
+- 👉 [Eco Master Equipamentos](https://github.com/carolinarlima/eco-master-equipamentos)  
+- 👉 [XShark Sistemas](https://github.com/carolinarlima/xshark-sistemas)  
+- 👉 [Jornada Viagens](https://github.com/carolinarlima/jornada-viagens)  
+- 👉 [Culturama](https://github.com/carolinarlima/culturama)  
+
+---
+
 
 ---
 
